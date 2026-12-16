@@ -18,7 +18,7 @@
     "processors": [
       {
         "identifier": "aafd3bb1-616f-3353-adb7-338ad13efce8",
-        "instanceIdentifier": "XXXX-DUMMY-XXXX-DUMMY",
+        "instanceIdentifier": "a1f638c4-99f9-4fb9-80ca-092835479c9e",
         "name": "Data Destroyer",
         "comments": "",
         "position": { "x": 0.0, "y": 0.0 },
