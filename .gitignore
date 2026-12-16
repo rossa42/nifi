@@ -1,0 +1,15 @@
+# Cargo and Maven build output
+target/
+*.rs.bk
+dependency-reduced-pom.xml
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local IDE and operating system files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

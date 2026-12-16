@@ -1,0 +1,13 @@
+[package]
+name = "nifi-cli"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "nifi-rs"
+path = "src/main.rs"
+
+[lints]
+workspace = true

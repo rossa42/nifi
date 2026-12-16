@@ -1,0 +1,4 @@
+# Preserve the original bytes of the Apache sources and resources.
+nifi/** -text -whitespace linguist-vendored
+nifi-api/** -text -whitespace linguist-vendored
+SHA256SUMS linguist-generated
