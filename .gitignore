@@ -13,3 +13,6 @@ dependency-reduced-pom.xml
 *.iml
 .DS_Store
 Thumbs.db
+
+# Generated archive
+nifi-source.zip
